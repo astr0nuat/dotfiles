@@ -13,7 +13,7 @@
 
 - name: "Zsh | Configure Zsh"
   ansible.builtin.file:
-    src: "{{ role_path }}/files/zshrc"
+    src: "{{ role_path }}/files/{{ 'zshrc.darwin' if ansible_facts['os_family'] == 'Darwin' else 'zshrc' }}"
     dest: "{{ ansible_user_dir }}/.zshrc"
     state: link
     force: true
