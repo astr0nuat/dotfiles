@@ -50,11 +50,6 @@ PERL_LOCAL_LIB_ROOT="/Users/logan/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_
 PERL_MB_OPT="--install_base \"/Users/logan/perl5\""; export PERL_MB_OPT;
 PERL_MM_OPT="INSTALL_BASE=/Users/logan/perl5"; export PERL_MM_OPT;
 
-set -o vi
-bindkey -M viins '^F' autosuggest-accept
-bindkey -M viins '^R' history-incremental-search-backward
-bindkey -M vicmd '^R' history-incremental-search-backward
-
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"
 eval "$(starship init zsh)"
