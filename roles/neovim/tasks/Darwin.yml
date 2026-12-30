@@ -8,6 +8,7 @@
       - unzip
       - ripgrep
       - tree-sitter-cli
+      - ansible-lint
     state: present
 
 - name: "Neovim | {{ ansible_distribution }} | Install"
