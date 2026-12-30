@@ -6,11 +6,10 @@ return {
 			local lint = require("lint")
 			lint.linters_by_ft = {
 				-- markdown = { 'markdownlint' },
-				yaml = { "ansible_lint" },
 				["yaml.ansible"] = { "ansible_lint" },
 			}
 			local lint_augroup = vim.api.nvim_create_augroup("lint", { clear = true })
-			vim.api.nvim_create_autocmd({ "BufEnter", "BufWritePost", "InsertLeave" }, {
+			vim.api.nvim_create_autocmd({ "BufEnter", "BufWritePost" }, {
 				group = lint_augroup,
 				callback = function()
 					if vim.bo.modifiable then
