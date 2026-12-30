@@ -5,6 +5,15 @@ vim.g.maplocalleader = " "
 -- Set to true if you have a Nerd Font installed and selected in the terminal
 vim.g.have_nerd_font = true
 
+-- Ansible filetype detection
+vim.filetype.add({
+	pattern = {
+		[".*/playbooks/.*%.yml"] = "yaml.ansible",
+		[".*/roles/.*%.yml"] = "yaml.ansible",
+		[".*/inventory/.*%.yml"] = "yaml.ansible",
+	},
+})
+
 -- [[ Setting options ]]
 -- See `:help vim.o`
 --  For more options, you can see `:help option-list`
